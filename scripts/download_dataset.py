@@ -10,7 +10,7 @@ import urllib.request
 import tarfile
 import zipfile
 
-DATASET_RELEASE_URL = "https://github.com/andrkech/arc-vega-drug-info-extractor/releases/download/v1.0.0/mhra_clusters_medgemma_27b.zip"
+DATASET_RELEASE_URL = "https://github.com/athena-ilsp/arc-vega-drug-info-extractor/releases/download/v1.0.0/mhra_clusters_medgemma_27b.zip"
 DEFAULT_DEST_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "data", "extracted_dataset"))
 
 def download_and_extract(url: str, dest_dir: str):
